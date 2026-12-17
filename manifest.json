@@ -1,0 +1,19 @@
+{
+  "name": "IELTS Academic AI Lab",
+  "short_name": "IELTS AI Lab",
+  "description": "Симулятор IELTS Academic (Speaking, Writing, Reading, Listening) с AI-оценкой по официальным критериям.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
